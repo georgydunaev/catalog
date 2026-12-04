@@ -1,6 +1,6 @@
 #!/usr/bin/env python3
 """
-Unit test suite for /hostramdisk/catalog/db.py engine and connection lifecycle.
+Unit test suite for /botworkspace/catalog/db.py engine and connection lifecycle.
 """
 
 import os
@@ -12,7 +12,6 @@ def _resolve_catalog_root() -> str:
     if "CATALOG_ROOT" in os.environ and os.path.isdir(os.environ["CATALOG_ROOT"]):
         return os.environ["CATALOG_ROOT"]
     for candidate in [
-        "/hostramdisk/catalog",
         "/botworkspace/catalog",
         os.path.normpath(os.path.join(os.path.dirname(__file__), "..")),
     ]:
