@@ -17,4 +17,4 @@
 
 ## 3. Railway Signaling and Host RAMDisk Workflow
 - **Grand Central Rule**: Reorganizing `catalog` switches dependent math/proof tracks (`track:set_theory_prover`, `track:academic_web`) to `RED`. Check `bash /botworkspace/tools/railway.sh status` before structural catalog edits.
-- **Polite Host RAMDisk Sync**: Pull via `bash /botworkspace/scripts/hostramdisk_workspace.sh pull catalog` and commit via `bash /botworkspace/scripts/hostramdisk_workspace.sh commit catalog "<message>"`.
+- **Polite Host RAMDisk Sync**: Pull via `bash /botworkspace/scripts/workspace.sh pull catalog` and commit via `bash /botworkspace/scripts/workspace.sh commit catalog "<message>"`.

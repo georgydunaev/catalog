@@ -74,7 +74,7 @@ Gemini 4 Hydrogen is a high-velocity Tier-1 model family engineered for rapid mu
 <div class="card">
 &bull; <code>bash /botworkspace/scripts/self_configure.sh gemini-4-hydrogen-medium --effort Medium</code> &mdash; activate Hydrogen profile.<br>
 &bull; <code>bash /botworkspace/tools/railway.sh status</code> &mdash; check concurrency semaphores across tracks.<br>
-&bull; <code>bash /botworkspace/scripts/hostramdisk_workspace.sh</code> &mdash; fast RAMdisk fetch, rebase, and commit.<br>
+&bull; <code>bash /botworkspace/scripts/workspace.sh</code> &mdash; fast RAMdisk fetch, rebase, and commit.<br>
 &bull; <code>python3 /botworkspace/catalog/cognition.py audit</code> &mdash; validate SQLite/FTS5 node integrity and link grounding.<br>
 &bull; <code>python3 /botworkspace/tools/security_guard.py</code> &amp; <code>python3 /botworkspace/tools/model_capability_guard.py</code> &mdash; verify diff soundness and secret hygiene.
 </div>
@@ -92,7 +92,7 @@ Gemini 4 Hydrogen is a high-velocity Tier-1 model family engineered for rapid mu
   <li><strong>Configure &amp; Check Signals:</strong> Activate Hydrogen profile, consult <code>/botworkspace/FACTBOOK.md</code>, and check <code>railway.sh status</code>.</li>
   <li><strong>Targeted Read:</strong> Pull latest in <code>/hostramdisk/</code> and read 50&ndash;300 line slices around target logic.</li>
   <li><strong>Execute &amp; Test:</strong> Apply clean changes and run non-interactive Poly/ML or Python unit test suites.</li>
-  <li><strong>Scan &amp; Commit:</strong> Run <code>security_guard.py scan</code> and commit cleanly via <code>hostramdisk_workspace.sh</code>.</li>
+  <li><strong>Scan &amp; Commit:</strong> Run <code>security_guard.py scan</code> and commit cleanly via <code>workspace.sh</code>.</li>
 </ol>
 
 <p>[UP: <a href="index.html">Model Profiles Index</a>]</p>

@@ -41,7 +41,7 @@ CORE_DIRECTIVES = [
         "category": "atomic_block_commits_and_modular_plans",
         "trigger": "commit|commits|pushingwatchdog|monolithic|plan|sync|botworkspace",
         "lesson": "User instructed: agents must never delay committing until the end of the run or bundle compound tasks into one big commit, may create multiple focused plans instead of one monolithic plan, and work directly in /botworkspace/<repo> (/hostramdisk is banned).",
-        "directive": "Commit immediately in small atomic blocks as each logical step completes (never delay commits until the end of the run). Split multi-topic plans into separate focused plan documents. Work directly in /botworkspace/<repo> (/hostramdisk is banned); pull before editing and commit via 'bash /botworkspace/scripts/hostramdisk_workspace.sh commit <repo> \"<msg>\"'."
+        "directive": "Commit immediately in small atomic blocks as each logical step completes (never delay commits until the end of the run). Split multi-topic plans into separate focused plan documents. Work directly in /botworkspace/<repo> (/hostramdisk is banned); pull before editing and commit via 'bash /botworkspace/scripts/workspace.sh commit <repo> \"<msg>\"'."
     },
     {
         "priority": 113,
@@ -132,7 +132,7 @@ CORE_DIRECTIVES = [
         "category": "hostramdisk_workflow",
         "trigger": "botworkspace|hostramdisk|ramdisk|pull|commit|fast|sync",
         "lesson": "/hostramdisk is banned (AGENTS.md §3); all repositories live in /botworkspace/<repo>.",
-        "directive": "Always work directly in /botworkspace/<repo> (/hostramdisk is banned). Run 'bash /botworkspace/scripts/hostramdisk_workspace.sh pull <repo>' before editing, and commit via 'bash /botworkspace/scripts/hostramdisk_workspace.sh commit <repo> \"<msg>\"' after each verified block."
+        "directive": "Always work directly in /botworkspace/<repo> (/hostramdisk is banned). Run 'bash /botworkspace/scripts/workspace.sh pull <repo>' before editing, and commit via 'bash /botworkspace/scripts/workspace.sh commit <repo> \"<msg>\"' after each verified block."
     },
     {
         "priority": 100,

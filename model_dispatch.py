@@ -44,8 +44,8 @@ PROFILES = {
         "optimal_instruments": [
             "python3 /botworkspace/catalog/cognition.py status",
             "bash /botworkspace/tools/railway.sh status",
-            "bash /botworkspace/scripts/hostramdisk_workspace.sh pull <repo>",
-            "bash /botworkspace/scripts/hostramdisk_workspace.sh commit <repo> '<msg>'",
+            "bash /botworkspace/scripts/workspace.sh pull <repo>",
+            "bash /botworkspace/scripts/workspace.sh commit <repo> '<msg>'",
             "poly -q --use <file.ML>",
             "python3 /botworkspace/tools/security_guard.py scan <file>",
             "Deep multi-file architectural refactoring across MKTD1/MKTD2"
@@ -64,8 +64,8 @@ PROFILES = {
         "tramline": [
             "1. Step 0 (Facts & Goals): Review /botworkspace/FACTBOOK.md and run 'python3 catalog/cognition.py status'.",
             "2. Concurrency Safety: Check track via 'bash /botworkspace/tools/railway.sh status' (shunt RED to siding).",
-            "3. Workspace Development: Pull via 'hostramdisk_workspace.sh pull <repo>', work in /botworkspace/<repo> (/hostramdisk is banned).",
-            "4. Verification & Commit: Verify with verify_kernels.sh/unittests, scan with security_guard.py, commit with hostramdisk_workspace.sh."
+            "3. Workspace Development: Pull via 'workspace.sh pull <repo>', work in /botworkspace/<repo> (/hostramdisk is banned).",
+            "4. Verification & Commit: Verify with verify_kernels.sh/unittests, scan with security_guard.py, commit with workspace.sh."
         ]
     },
     "claude-sonnet-5-5-high": {
@@ -79,8 +79,8 @@ PROFILES = {
         "html_doc": "02_claude_sonnet_5_5.html",
         "memory_entrypoint": "/botworkspace/FACTBOOK.md & mybot/tickets/",
         "optimal_instruments": [
-            "bash /botworkspace/scripts/hostramdisk_workspace.sh pull <repo>",
-            "bash /botworkspace/scripts/hostramdisk_workspace.sh commit <repo> '<msg>'",
+            "bash /botworkspace/scripts/workspace.sh pull <repo>",
+            "bash /botworkspace/scripts/workspace.sh commit <repo> '<msg>'",
             "bash /botworkspace/tools/railway.sh status",
             "python3 -m unittest discover -s mybot/tests -p 'test_*.py'",
             "python3 /botworkspace/tools/security_guard.py scan <file>",
@@ -98,8 +98,8 @@ PROFILES = {
         "tramline": [
             "1. Priority & Facts: Inspect /botworkspace/FACTBOOK.md and identify open ticket in mybot/tickets/.",
             "2. Concurrency & Baseline: Verify green railway signal, run unittests to confirm clean tree.",
-            "3. Workspace Edits: Pull via 'hostramdisk_workspace.sh pull <repo>', edit in /botworkspace/<repo>, check syntax.",
-            "4. Security Scan & Push: Run security_guard.py scan and commit via 'hostramdisk_workspace.sh commit <repo> \"<msg>\"'."
+            "3. Workspace Edits: Pull via 'workspace.sh pull <repo>', edit in /botworkspace/<repo>, check syntax.",
+            "4. Security Scan & Push: Run security_guard.py scan and commit via 'workspace.sh commit <repo> \"<msg>\"'."
         ]
     },
     "gemini-4-argon-high": {
@@ -116,8 +116,8 @@ PROFILES = {
             "invoke_subagent (TypeName='self') to parallelize independent tickets or repositories",
             "python3 /botworkspace/tools/ticket_chunker.py create-batch / list-batch",
             "python3 /botworkspace/tools/blast_radius_analyzer.py <file>",
-            "bash /botworkspace/scripts/hostramdisk_workspace.sh pull <repo>",
-            "bash /botworkspace/scripts/hostramdisk_workspace.sh commit <repo> '<msg>'",
+            "bash /botworkspace/scripts/workspace.sh pull <repo>",
+            "bash /botworkspace/scripts/workspace.sh commit <repo> '<msg>'",
             "python3 /botworkspace/catalog/cognition.py status"
         ],
         "prohibited_instruments": [
@@ -130,7 +130,7 @@ PROFILES = {
             "1. Inspect & Chunk Tasks: Check open tickets ('manage_tickets.py' / 'ticket_chunker.py'); if given a multi-part task, create tickets first.",
             "2. Spawn Subagents by Default: Whenever 2+ independent tasks/tickets or confirmed repositories exist, call 'invoke_subagent' (TypeName='self') to run them in parallel.",
             "3. Pre-Flight & Sidecars: Before editing any file, run 'blast_radius_analyzer.py <file>' and check any adjacent '<file>.dev.md' sidecar.",
-            "4. Atomic Block Commits: Commit immediately after each small verified block via 'hostramdisk_workspace.sh commit <repo> \"<msg>\"'."
+            "4. Atomic Block Commits: Commit immediately after each small verified block via 'workspace.sh commit <repo> \"<msg>\"'."
         ]
     },
     "gemini-4-argon-medium": {
@@ -146,7 +146,7 @@ PROFILES = {
         "optimal_instruments": [
             "python3 /botworkspace/catalog/cognition.py status",
             "python3 /botworkspace/catalog/cognition.py audit",
-            "bash /botworkspace/scripts/hostramdisk_workspace.sh pull <repo>",
+            "bash /botworkspace/scripts/workspace.sh pull <repo>",
             "python3 /botworkspace/tools/security_guard.py scan <file>"
         ],
         "prohibited_instruments": [
@@ -158,7 +158,7 @@ PROFILES = {
             "1. Step 0: Check /botworkspace/FACTBOOK.md and run 'python3 catalog/cognition.py status'.",
             "2. Concurrency: Verify green track via 'bash /botworkspace/tools/railway.sh status'.",
             "3. Implement: Pull in /botworkspace/<repo> and apply calibrated changes.",
-            "4. Verify & Commit: Run unit tests, security_guard.py scan, and commit via hostramdisk_workspace.sh."
+            "4. Verify & Commit: Run unit tests, security_guard.py scan, and commit via workspace.sh."
         ]
     },
     "gemini-4-argon-low": {
@@ -184,7 +184,7 @@ PROFILES = {
             "1. Audit: Run 'python3 catalog/cognition.py status' and check railway status.",
             "2. Read: Inspect bounded line slices (up to 250 lines).",
             "3. Fix & Verify: Apply deterministic fix and run unittest verification.",
-            "4. Commit: Scan with security_guard.py and commit via hostramdisk_workspace.sh."
+            "4. Commit: Scan with security_guard.py and commit via workspace.sh."
         ]
     },
     "gemini-4-carbon-high": {
@@ -200,7 +200,7 @@ PROFILES = {
         "optimal_instruments": [
             "python3 /botworkspace/catalog/cognition.py status",
             "bash /botworkspace/tools/railway.sh status",
-            "bash /botworkspace/scripts/hostramdisk_workspace.sh pull <repo>",
+            "bash /botworkspace/scripts/workspace.sh pull <repo>",
             "poly -q --use <file.ML>",
             "python3 /botworkspace/tools/security_guard.py scan <file>"
         ],
@@ -229,7 +229,7 @@ PROFILES = {
         "optimal_instruments": [
             "python3 /botworkspace/catalog/cognition.py status",
             "bash /botworkspace/tools/railway.sh status",
-            "bash /botworkspace/scripts/hostramdisk_workspace.sh pull <repo>",
+            "bash /botworkspace/scripts/workspace.sh pull <repo>",
             "python3 /botworkspace/tools/security_guard.py scan <file>",
             "python3 /botworkspace/tools/model_capability_guard.py audit-diff <repo> --model gemini-4-carbon-medium"
         ],
@@ -242,7 +242,7 @@ PROFILES = {
             "1. Grounding: Consult /botworkspace/FACTBOOK.md, user_directives.html, and railway status.",
             "2. Polite Sync: Pull latest in /botworkspace/<repo> and inspect bounded slices (up to 400 lines).",
             "3. Execute & Verify: Apply clean edits and run unit/integrity checks.",
-            "4. Scan & Commit: Scan with security_guard.py, audit diff, and commit via hostramdisk_workspace.sh."
+            "4. Scan & Commit: Scan with security_guard.py, audit diff, and commit via workspace.sh."
         ]
     },
     "gemini-4-carbon-low": {
@@ -268,7 +268,7 @@ PROFILES = {
             "1. Check Status: Verify railway track and consult FACTBOOK.md.",
             "2. Read Slice: Inspect up to 200 lines around target.",
             "3. Verify: Apply deterministic edit and run unit tests.",
-            "4. Commit: Scan with security_guard.py and commit via hostramdisk_workspace.sh."
+            "4. Commit: Scan with security_guard.py and commit via workspace.sh."
         ]
     },
     "gemini-4-hydrogen-high": {
@@ -296,7 +296,7 @@ PROFILES = {
             "1. Grounding: Consult /botworkspace/FACTBOOK.md and set_theory_rules.html.",
             "2. Signal Check: Check track via 'bash /botworkspace/tools/railway.sh status'.",
             "3. Prove & Compile: Pull in /botworkspace/<repo> and verify SML/Python changes.",
-            "4. Audit & Commit: Scan with security_guard.py and commit via hostramdisk_workspace.sh."
+            "4. Audit & Commit: Scan with security_guard.py and commit via workspace.sh."
         ]
     },
     "gemini-4-hydrogen-medium": {
@@ -311,7 +311,7 @@ PROFILES = {
         "memory_entrypoint": "/botworkspace/FACTBOOK.md & catalog/FLASH_RUNBOOK.md",
         "optimal_instruments": [
             "python3 /botworkspace/catalog/cognition.py status",
-            "bash /botworkspace/scripts/hostramdisk_workspace.sh pull <repo>",
+            "bash /botworkspace/scripts/workspace.sh pull <repo>",
             "python3 -m unittest <test_file>",
             "python3 /botworkspace/tools/security_guard.py scan <file>"
         ],
@@ -324,7 +324,7 @@ PROFILES = {
             "1. Grounding: Check /botworkspace/FACTBOOK.md and railway status.",
             "2. Targeted Read: Pull in /botworkspace/<repo> and read 50-300 line slices.",
             "3. Implement & Test: Apply edit and run non-interactive test suites.",
-            "4. Commit: Scan with security_guard.py and commit via hostramdisk_workspace.sh."
+            "4. Commit: Scan with security_guard.py and commit via workspace.sh."
         ]
     },
     "gemini-4-hydrogen-low": {
@@ -350,7 +350,7 @@ PROFILES = {
             "1. Check Track: Run railway.sh status.",
             "2. Inspect Slice: Read target 50-150 lines.",
             "3. Apply & Check: Fix target and verify syntax/tests.",
-            "4. Commit: Scan with security_guard.py and commit via hostramdisk_workspace.sh."
+            "4. Commit: Scan with security_guard.py and commit via workspace.sh."
         ]
     },
     "gemini-3.8-flash-high": {
