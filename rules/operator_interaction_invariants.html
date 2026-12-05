@@ -53,7 +53,7 @@ pre, code { font-family: monospace; background: #eee; padding: 2px 4px; }
 <div class="box">
 <ol>
   <li><strong>MathJax TeX Catcode 6 Invariant (No Raw <code>#</code> in Math Mode):</strong>
-    TeX reserves <code>#</code> for macro parameters inside math delimiters <code>\( ... \)</code> and <code>$$ ... $$</code>. SML generators must NEVER output literal <code>#</code> inside math mode (such as <code>\color{#60a5fa}</code> or anchor tags <code>#DefOrdinalClass</code>). Use CSS classes or <code>\color[RGB]{r,g,b}</code> where required.
+    TeX reserves <code>#</code> for macro parameters inside math delimiters <code>\( ... \)</code> and <code>$$ ... $$</code>. SML generators must NEVER output literal <code>#</code> inside math mode (such as <code>\color{#60a5fa}</code> or anchor tags <code>#def_ordinal_class</code>). Use CSS classes or <code>\color[RGB]{r,g,b}</code> where required.
   </li>
   <li><strong>Formula Token Whitespace Invariant:</strong>
     In LaTeX mode, always preserve intentional whitespace between identifiers, constants, and binders (e.g., <code>plan_ord_def \omega</code> rather than collapsed <code>plan_ord_def\omega</code>).
